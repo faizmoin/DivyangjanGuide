@@ -1,6 +1,6 @@
 {
-  "versionName": "1.9.1",
-  "versionCode": 24,
-  "apkUrl": "PLACEHOLDER_ADD_APK_DOWNLOAD_URL_HERE",
-  "releaseNotes": "1.9.1: the app's own print buttons were removed, and both buttons now open the Divyangjan portal inside the app."
+ "versionName": "1.9.3",
+ "versionCode": 26,
+ "apkUrl": "https://github.com/faizmoin/DivyangjanGuide/releases/download/v1.9.3/DivyangjanGuide-v1.9.3.apk",
+ "releaseNotes": "Adds Check for update, and the app now tells you when a newer version is available."
 }
