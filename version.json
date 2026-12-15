@@ -1,6 +1,6 @@
 {
- "versionName": "1.9.7",
- "versionCode": 30,
- "apkUrl": "https://github.com/faizmoin/DivyangjanGuide/releases/download/v1.9.7/DivyangjanGuide-v1.9.7.apk",
- "releaseNotes": "On the railway card page the UDID number now stays in the left column, clear of the QR panel, set smaller so the whole number shows."
+ "versionName": "1.9.5",
+ "versionCode": 28,
+ "apkUrl": "https://github.com/faizmoin/DivyangjanGuide/releases/download/v1.9.5/DivyangjanGuide-v1.9.5.apk",
+ "releaseNotes": "On the railway card page the disability line, the UDID or EPIC line and the validity line no longer print on top of each other. No value on the card changes."
 }
