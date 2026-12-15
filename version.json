@@ -1,6 +1,6 @@
 {
- "versionName": "1.9.3",
- "versionCode": 26,
- "apkUrl": "https://github.com/faizmoin/DivyangjanGuide/releases/download/v1.9.3/DivyangjanGuide-v1.9.3.apk",
- "releaseNotes": "Adds Check for update, and the app now tells you when a newer version is available."
+ "versionName": "1.9.4",
+ "versionCode": 27,
+ "apkUrl": "https://github.com/faizmoin/DivyangjanGuide/releases/download/v1.9.4/DivyangjanGuide-v1.9.4.apk",
+ "releaseNotes": "The portal's own print button now opens the phone's print screen. Updates download inside the app, with the percentage shown, and the installer opens by itself when the download finishes."
 }
