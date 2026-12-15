@@ -1,6 +1,6 @@
 {
- "versionName": "1.9.6",
- "versionCode": 29,
- "apkUrl": "https://github.com/faizmoin/DivyangjanGuide/releases/download/v1.9.6/DivyangjanGuide-v1.9.6.apk",
- "releaseNotes": "On the railway card page the UDID number now sits clear of the QR panel, so the whole number shows and no digit is cut off."
+ "versionName": "1.9.7",
+ "versionCode": 30,
+ "apkUrl": "https://github.com/faizmoin/DivyangjanGuide/releases/download/v1.9.7/DivyangjanGuide-v1.9.7.apk",
+ "releaseNotes": "On the railway card page the UDID number now stays in the left column, clear of the QR panel, set smaller so the whole number shows."
 }
