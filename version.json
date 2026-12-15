@@ -1,6 +1,6 @@
 {
- "versionName": "1.9.4",
- "versionCode": 27,
- "apkUrl": "https://github.com/faizmoin/DivyangjanGuide/releases/download/v1.9.4/DivyangjanGuide-v1.9.4.apk",
- "releaseNotes": "The portal's own print button now opens the phone's print screen. Updates download inside the app, with the percentage shown, and the installer opens by itself when the download finishes."
+ "versionName": "1.9.5",
+ "versionCode": 28,
+ "apkUrl": "https://github.com/faizmoin/DivyangjanGuide/releases/download/v1.9.5/DivyangjanGuide-v1.9.5.apk",
+ "releaseNotes": "On the railway card page the disability line, the UDID or EPIC line and the validity line no longer print on top of each other. No value on the card changes."
 }
