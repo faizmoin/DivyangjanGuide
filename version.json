@@ -1,6 +1,6 @@
 {
- "versionName": "1.9.5",
- "versionCode": 28,
- "apkUrl": "https://github.com/faizmoin/DivyangjanGuide/releases/download/v1.9.5/DivyangjanGuide-v1.9.5.apk",
- "releaseNotes": "On the railway card page the disability line, the UDID or EPIC line and the validity line no longer print on top of each other. No value on the card changes."
+ "versionName": "1.9.8",
+ "versionCode": 31,
+ "apkUrl": "https://github.com/faizmoin/DivyangjanGuide/releases/download/v1.9.8/DivyangjanGuide-v1.9.8.apk",
+ "releaseNotes": "1.9.8: the consent checkbox on the portal's forms now has a name, so TalkBack reads the consent sentence instead of only \"checkbox, not checked\". New Accessibility settings screen: text size, bold text, high contrast, highlight links, text spacing, hide images, and a reset."
 }
